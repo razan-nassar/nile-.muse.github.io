@@ -1,0 +1,468 @@
+/* Reset بسيط */
+
+* {
+  margin: 0;
+
+  padding: 0;
+
+  box-sizing: border-box;
+
+  font-family: "Cairo", sans-serif;
+}
+
+nav {
+  background-color: rgba(8, 8, 54, 0.05);
+
+  backdrop-filter: blur(10px) !important;
+
+  border-bottom: 1px solid rgba(255, 255, 255, 0.1) !important;
+
+  padding: 20px;
+
+  position: fixed; 
+
+  display: flex;
+
+  top: 0%;
+  justify-content: center;
+
+  width: 100%;
+
+  z-index: 9999;
+}
+
+.profile {
+  position: absolute;
+
+  top: 15px;
+
+  left: 20px;
+
+  width: 60px;
+
+  height: 60px;
+
+  border-radius: 50%;
+
+  overflow: hidden; 
+
+  border: 2px solid #d4af37;
+
+  transition: 0.3s;
+}
+
+.profile img {
+  width: 100%;
+
+  height: 100%;
+
+  object-fit: cover; 
+}
+
+.profile:hover {
+  transform: scale(1.2);
+}
+
+.links {
+  margin-top: 40px;
+
+  display: flex;
+
+  justify-content: center;
+
+  flex-direction: row;
+}
+
+.links a {
+  color: #0a1f44;
+
+  margin: 0 15px; 
+
+  text-decoration: none;
+
+  font-weight: bold; 
+
+  transition: 0.3s;
+}
+
+.links a:hover {
+  color: rgb(235, 200, 105);
+
+  transition: 0.3s;
+
+  transform: scale(1.1);
+}
+
+button {
+  margin-left: 10px;
+  right: 4px !important;
+
+  padding: 10px 20px;
+
+  background: #0a1f44;
+
+  color: white;
+
+  border: none;
+
+  border-radius: 20px;
+
+  cursor: pointer; 
+
+  transition: 0.3s;
+}
+
+button:hover {
+  color: #d4af37;
+
+  transform: scale(1.05);
+}
+
+#dark-mode {
+  position: absolute;
+
+  right: 20px;
+
+  top: 15px;
+
+  border: 3px solid rgb(235, 200, 105);
+
+  border-radius: 100%;
+
+  padding: 0%;
+
+  width: 50px;
+  height: 50px;
+  overflow: hidden;
+  transition: 0.5s;
+}
+
+#dark-mode img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+
+[data-theme="dark"] body{
+  background-image: url(allimage/black.png);
+}
+
+body {
+  background-image: url("allimage/light.png");
+
+  background-size: cover;
+
+  background-position: center;
+
+  background-attachment: fixed;
+
+  transition: 0.4s ease;
+}
+
+/* الكونتينر الأساسي */
+
+.profile-container {
+  width: 90%;
+
+  max-width: 1100px;
+
+  margin: 40px auto;
+  padding-top: 100px;
+}
+
+/* ====== معلومات المستخدم ====== */
+
+.user-info {
+  background-color: rgba(255, 255, 250, 0.7);
+
+  backdrop-filter: blur(3px);
+
+  border-bottom: 1px solid rgba(255, 255, 250, 0.3);
+
+  padding: 25px;
+
+  border-radius: 20px;
+
+  text-align: center;
+
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+
+  margin-bottom: 25px;
+}
+
+[data-theme="dark"] .user-info{
+    background-color: rgb(124, 111, 95);
+     border: #bc9b6b double 4px;
+  filter: drop-shadow(0 0 2px #d4af37);
+}
+.user-info img {
+  width: 120px;
+
+  height: 120px;
+
+  border-radius: 50%;
+
+  object-fit: cover;
+
+  border: 4px solid rgb(15, 15, 84);
+
+  margin-bottom: 10px;
+}
+
+.user-info img:hover {
+  transition: 0.3s;
+
+  transform: scale(1.1);
+}
+
+#userPhoto {
+  width: 120px;
+
+  height: 120px;
+
+  border-radius: 50%;
+
+  object-fit: cover;
+
+  border: 3px solid #ddd;
+
+  background: #f0f0f0;
+}
+
+.user-info h2 {
+  font-size: 22px;
+
+  margin-bottom: 5px;
+
+  color: #333;
+}
+[data-theme="dark"] .user-info h2{
+    color: #332107;
+}
+
+.user-info p {
+  color: #777;
+  margin-bottom: 15px;
+}
+[data-theme="dark"] .user-info p{
+color: #bc9b6b;
+}
+
+
+.logout-btn {
+  background: transparent;
+
+  border: 1px solid red;
+
+  color: red;
+
+  padding: 8px 16px;
+
+  border-radius: 6px;
+
+  transition: 0.3s;
+}
+[data-theme="dark"] .logout-btn{
+  border: 1px solid rgb(104, 1, 1);
+
+  color: rgb(104, 1, 1);
+
+}
+.logout-btn:hover {
+  background: red;
+
+  color: white;
+
+  transform: scale(1.1);
+}
+[data-theme="dark"] .logout-btn:hover{
+  background-color:  rgb(104, 1, 1);
+}
+
+/* ====== النشاط ====== */
+
+.user-activity {
+  display: grid;
+
+  grid-template-columns: 1fr 1fr;
+
+  gap: 20px;
+}
+
+/* البوكسات */
+
+.activity-box {
+  background-color: rgba(255, 255, 250, 0.7);
+
+  backdrop-filter: blur(3px);
+
+  border-bottom: 1px solid rgba(255, 255, 250, 0.3);
+
+  padding: 20px;
+
+  border-radius: 20px;
+
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.05);
+}
+[data-theme="dark"] .activity-box{
+    background-color: rgb(124, 111, 95);
+     border: #bc9b6b double 4px;
+  filter: drop-shadow(0 0 2px #d4af37);
+}
+
+.activity-box h3 {
+  margin-bottom: 15px;
+
+  color: rgb(15, 15, 84);
+}
+[data-theme="dark"] .activity-box h3{
+    color: #332107;
+}
+
+/* ====== الحجوزات ====== */
+
+#bookingsList li {
+  list-style: none;
+
+  padding: 10px;
+
+  background: #f0f4ff;
+
+  border-radius: 10px;
+
+  margin-bottom: 10px;
+
+  transition: 0.3s;
+}
+
+#bookingsList li:hover {
+  background: #dce6ff;
+
+  transform: translateX(-5px);
+}
+
+/* ====== المتاحف ====== */
+
+.museums-grid {
+  display: flex;
+
+  gap: 10px;
+
+  flex-wrap: wrap;
+}
+
+.museum-card {
+  width: 100px;
+
+  text-align: center;
+
+  background: #fafafa;
+
+  border-radius: 15px;
+
+  padding: 10px;
+
+  transition: 0.3s;
+
+  cursor: pointer;
+}
+
+.museum-card:hover {
+  transform: translateY(-5px);
+
+  box-shadow: 0 8px 15px rgba(0, 0, 0, 0.1);
+}
+
+.museum-card img {
+  width: 100%;
+
+  border-radius: 10px;
+
+  margin-bottom: 5px;
+}
+
+.museum-card p {
+  font-size: 14px;
+
+  color: #333;
+}
+
+footer {
+  clear: both;
+
+  display: block;
+
+  background-color: rgb(8, 8, 54);
+
+  backdrop-filter: blur(10px);
+
+  border-top: 1px solid rgba(255, 255, 255, 0.1);
+
+  text-align: center;
+
+  padding: 20px 0;
+
+  position: relative;
+
+  bottom: 0;
+
+  left: 0;
+
+  width: 100%;
+
+  z-index: 10000;
+
+  background: transparent;
+
+  margin-top: 100;
+  padding-bottom: 70px;
+}
+
+/* ====== Responsive ====== */
+
+@media (max-width: 768px) {
+  .user-activity {
+    grid-template-columns: 1fr !important;
+  }
+}
+
+.clear-btn {
+  background: transparent;
+
+  border: 1px solid red;
+  background-color: red;
+
+  color: white;
+
+  padding: 8px 16px;
+
+  border-radius: 6px;
+
+  transition: 0.3s;
+}
+
+[data-theme="dark"] .clear-btn{
+  border: 1px solid rgb(104, 1, 1);
+background-color: rgb(104, 1, 1);
+  color: rgb(255, 255, 255);
+
+}
+[data-theme="dark"] .links a {
+  color: #dfa952;
+}
+[data-theme="dark"] .links a:hover {
+  color: #e3cab6;
+  text-shadow:
+    0 0 10px #fffdd0,
+    0 0 20px #201901;
+  transition: 0.3s;
+}
+[data-theme="dark"] footer {
+  color: #422f25;
+}
+[data-theme="dark"] footer hr {
+  color: #bc9b6b;
+}
+[data-theme="dark"] footer a {
+  color: #d49837;
+}

@@ -1,0 +1,105 @@
+body{
+ margin: 0%;
+background-image: url(allimage/login.bg.jpeg);
+background-size: cover;
+background-attachment: fixed;
+background-repeat:no-repeat ;
+font-family: 'Gill Sans', 'Gill Sans MT', Calibri, 'Trebuchet MS', sans-serif;
+}
+ h1{
+    margin-top: 15px;
+    margin-bottom: 5px;
+    font-size: 40px;
+    text-align: center;
+    font-family:fantasy;
+    color:  rgb(55, 38, 22);
+ }   
+
+div{text-align: center; }
+p{
+    margin-top: 5px;
+    text-align: center;
+    font-family: cursive;
+    color: rgb(58, 46, 24);
+}
+.login-container{
+    width: 80%;
+    margin-inline: 150px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+.form-container {
+    width: 60%;
+    margin-top: 50px;
+    margin-left: 60px ;
+    padding-block: 50px;
+    padding-inline: 30px;
+    background: rgb(76, 51, 11);
+    border-radius: 20px;
+    box-shadow: 0 0 10px rgba(196, 187, 169, 0.881);
+    
+}
+.welcome-tittle{
+    margin-top: 10px;
+    width: 100%;
+    background-color: rgb(243, 226, 186);
+    border-radius: 20px;
+    border: 4px double #8b5a2b;
+  filter: drop-shadow(0 0 5px #d4af37);
+}
+
+h2 {
+    margin-top: 0%;
+    text-decoration: underline rgb(45, 32, 2);
+    font-size: 40px;
+    text-align: center;
+    color:rgb(248, 195, 89);
+      text-shadow:
+    0 0 10px #241806,
+    0 0 15px #a57324;
+}
+
+input {
+    width: 95%;
+    padding: 15px;
+    margin-bottom: 35px;
+    border: 2px double #dca028;
+    border-radius: 5px;
+    background-color: rgb(255, 243, 227);
+}
+
+input:focus {
+    border-color: rgb(68, 47, 28);
+    outline: none;
+}
+
+#log {
+    width: 49%;
+    padding: 10px;
+    background: rgb(40, 33, 20);
+    color: rgb(255, 243, 227);
+    border: none;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 100%;
+}
+
+#log:hover {
+    background: rgb(171, 142, 80);
+}
+#sub{
+    width: 49%;
+    padding: 10px;
+    background: rgba(255, 243, 227 ,0.9);
+    color: rgb(68, 49, 13);
+    border:none ;
+    border-radius: 5px;
+    cursor: pointer;
+    font-size: 100%;
+}
+#sub:hover {
+    background: rgb(248, 241, 224);}
+.bttn{
+    margin-bottom: 40px;
+}

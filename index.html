@@ -1,0 +1,32 @@
+<!DOCTYPE html>
+<head>
+<title>Welcome</title>
+<link rel="stylesheet" href="index.css">
+</head>
+
+<body>
+   <div class="login-container">
+    <div class="welcome-tittle">
+    <h1>Welcome to the history of Egypt</h1>
+<p>
+   Where every stone tells a story and every monument holds a mystery.<br>
+   Here the past meets the presentAnd the future is inspired by a timeless civilization.<br>
+   Explore the land where everything began 
+</p></div>
+<div class="form-container">
+    <div><h2>Log in</h2></div>
+    <form id="loginForm">
+        <input type="email" placeholder="Email" required id="loginEmail">
+        <input type="password" placeholder="Password" required id="loginPass">
+        <div class="bttn">
+        <!-- في صفحة index.html -->
+<button id="log" type="button" onclick="handleLogin(event)">Submit</button>
+        <a href="signup.html"><button id="sub" type="button" >Sign up</button></a></div>
+    </form>
+
+</div>
+   <audio id="bgAudio" autoplay loop>
+  <source src="video sound/sound.mp3" type="audio/mpeg">
+</audio>
+</div>
+<script src="main2.js"></script></body>

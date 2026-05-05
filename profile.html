@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+
+<html>
+<head>
+
+<title>Profile Page</title>
+<meta charset="UTF-8">
+<link rel="stylesheet" href="profile.css">
+
+</head>
+<body>
+  <nav>
+  <a href="profile.html" class="profile">
+     <img src="allimage/profile l.jpeg" />
+        </a>
+
+        <div class="links">
+          <a href="home.html">Home</a>
+          <a href="contact.html">Contact Us</a>
+          <a href="gallary.html">Show Gallery</a>
+          <a href="ticket.html">Tickets</a>
+        </div>
+      </div>
+      <div>
+        <button id="dark-mode">
+          <img
+            src="allimage/botton dark.jpeg"
+            data-dark-src="allimage/botton light.jpeg"
+          />
+        </button>
+
+</nav>
+<audio id="bgAudio" loop>
+    <source src="video sound/sound.mp3" type="audio/mpeg">
+</audio>
+<div class="profile-container">
+<section class="user-info">
+ <img src="allimage/profile l.jpeg" id="userPhoto">
+ <h2 id="userName">User Name</h2>
+ <p id="userEmail">user@example.com</p>
+ <button onclick="logout()" class="logout-btn">Logout</button>
+ <button onclick="clearBookings()" class="clear-btn">Clear All Bookings</button>
+</section>
+
+<div class="user-activity">
+<section class="activity-box">
+ <h3>Last Bookings</h3>
+ <ul id="bookingsList"></ul>
+</section>
+<section class="activity-box">
+ <h3>Visited Museums</h3>
+<div id="visitedMuseums" class="museums-grid"></div>
+</section>
+
+</div>
+<footer>
+<hr>
+<br>
+&copy;2026 Eternal Egypt Museums All Right Reserved <br>
+<a href="mailto:Eternal Egypt Museums @gmail.com" >Eternal Egypt Museums@gmail.com</a>
+</footer>
+
+<script src="js.js"></script><script src="main2.js"></script>
+  </body>
+</body>
+
+
+</html>
